@@ -20,7 +20,7 @@ const IssuesManagement = ({ fetchPromise }) => {
     <div>
       {/* Box */}
 
-      <CountBox data={data} />
+      <CountBox data={data}/>
 
       {/* Toggle buttons */}
       <Toggles_Btns
