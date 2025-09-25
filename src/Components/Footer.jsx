@@ -6,9 +6,9 @@ const Footer = () => {
    
     <div className="bg-black">
         <Container>
-      <footer className="footer py-10 px-2 sm:footer-horizontal bg-neutral text-neutral-content grid-rows-2">
+      <footer className="footer py-10  sm:footer-horizontal bg-neutral text-neutral-content grid-rows-1">
       <nav>
-        <h6 className="footer-title">Services</h6>
+        <h6 className="footer-title">PH-Services</h6>
         <a className="link link-hover">Branding</a>
         <a className="link link-hover">Design</a>
         <a className="link link-hover">Marketing</a>
@@ -35,14 +35,14 @@ const Footer = () => {
         <a className="link link-hover">GitHub</a>
       </nav>
       <nav>
-        <h6 className="footer-title">Explore</h6>
+        <h6 className="footer-title">Explore PH PlatForm</h6>
         <a className="link link-hover">Features</a>
         <a className="link link-hover">Enterprise</a>
         <a className="link link-hover">Security</a>
         <a className="link link-hover">Pricing</a>
       </nav>
       <nav>
-        <h6 className="footer-title">Apps</h6>
+        <h6 className="footer-title">PH-Apps</h6>
         <a className="link link-hover">Mac</a>
         <a className="link link-hover">Windows</a>
         <a className="link link-hover">iPhone</a>

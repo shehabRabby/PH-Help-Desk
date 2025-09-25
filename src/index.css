@@ -1,2 +1,6 @@
 @import "tailwindcss";
 @plugin "daisyui";
+
+.toggle-btn{
+    @apply px-4 py-1  border-purple-500  bg-purple-100 font-normal;
+}
