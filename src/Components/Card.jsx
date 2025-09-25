@@ -1,8 +1,26 @@
 import React from "react";
 
-const Card = ({ issue }) => {
+const Card = ({ issue, data, setData }) => {
+  const handleClick = () => {
+    const expectedData = data.find((element) => { return element.ticketId == issue.ticketId;});
+
+    if (expectedData.status == "Pending") {
+      expectedData.status = "Submitted";
+    }else if(expectedData.status == "Submitted"){
+      expectedData.status = "Reviewed";
+    }
+
+    const restData = data.filter((element) => element.ticketId != issue.ticketId);
+    setData([expectedData,...restData])
+
+    };
+
+
   return (
-    <div className="rounded-md cursor-pointer shadow-sm p-8">
+    <div
+      className="rounded-md cursor-pointer shadow-sm p-8"
+      onClick={handleClick}
+    >
       <img
         className="h-[80px] rounded-full"
         src={issue.userImg}
